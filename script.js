@@ -1,4 +1,18 @@
 const demoTitles = [
+  {
+  id: 'the-orphans-vj-emmy',
+  title: 'The Orphans',
+  year: '',
+  genre: '',
+  language: 'Luganda VJ',
+  vj: 'VJ Emmy',
+  rating: 'New',
+  tag: 'VJ EMMY',
+  kind: 'Movie',
+  description: 'A movie translated by VJ Emmy.',
+  poster: 'linear-gradient(145deg,#657b87,#3d5360 48%,#12191f)',
+  shelf: 'new'
+},
   {id:'river-beyond',title:'The River Beyond',year:'2026',genre:'Drama',language:'Luganda VJ',vj:'VJ Nambi',rating:'8.4',tag:'NEW',kind:'Movie',description:'A family returns to the lakeside village they left behind and discovers that some promises travel further than the river.',poster:'linear-gradient(145deg,#82968a,#384e48 48%,#111817)',shelf:'new',featured:true},
   {id:'kampala-nights',title:'Kampala Nights',year:'2025',genre:'Drama',language:'Ugandan',vj:'Original audio',rating:'8.1',tag:'UGANDAN FILM',kind:'Movie',description:'One night in the city brings a boda rider, a radio host and a runaway bride onto the same unexpected path.',poster:'linear-gradient(145deg,#d17e4b,#653c38 47%,#17151c)',shelf:'new'},
   {id:'last-drum',title:'The Last Drum',year:'2026',genre:'Action',language:'Luganda VJ',vj:'VJ Kato',rating:'8.7',tag:'VJ PICK',kind:'Movie',description:'When a sacred drum goes missing, a young mechanic follows its trail to protect the community’s oldest tradition.',poster:'linear-gradient(145deg,#c69a52,#755331 45%,#1c1714)',shelf:'new'},
