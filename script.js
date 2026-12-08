@@ -1,15 +1,15 @@
 const demoTitles = [
-  {
+ {
   id: 'the-orphans-vj-emmy',
   title: 'The Orphans',
-  year: '',
-  genre: '',
+  year: '2025',
+  genre: 'Action',
   language: 'Luganda VJ',
   vj: 'VJ Emmy',
   rating: 'New',
   tag: 'VJ EMMY',
   kind: 'Movie',
-  description: 'A movie translated by VJ Emmy.',
+  description: 'Two estranged childhood friends—one now a police officer, the other a fixer—reunite after a former partner dies suspiciously. Her daughter’s search for answers draws them into a dangerous case.',
   poster: 'linear-gradient(145deg,#657b87,#3d5360 48%,#12191f)',
   shelf: 'new'
 },
