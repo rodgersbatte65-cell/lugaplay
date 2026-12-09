@@ -11,7 +11,8 @@ const demoTitles = [
   kind: 'Movie',
   description: 'Two estranged childhood friends—one now a police officer, the other a fixer—reunite after a former partner dies suspiciously. Her daughter’s search for answers draws them into a dangerous case.',
   poster: 'linear-gradient(145deg,#657b87,#3d5360 48%,#12191f)',
-  shelf: 'new'
+  shelf: 'new',
+  videoUrl: 'https://res.cloudinary.com/wbeap2af/video/upload/v1796782172/WhatsApp_Video_2026-11-30_at_4.10.37_AM.mp4'
 },
   {id:'river-beyond',title:'The River Beyond',year:'2026',genre:'Drama',language:'Luganda VJ',vj:'VJ Nambi',rating:'8.4',tag:'NEW',kind:'Movie',description:'A family returns to the lakeside village they left behind and discovers that some promises travel further than the river.',poster:'linear-gradient(145deg,#82968a,#384e48 48%,#111817)',shelf:'new',featured:true},
   {id:'kampala-nights',title:'Kampala Nights',year:'2025',genre:'Drama',language:'Ugandan',vj:'Original audio',rating:'8.1',tag:'UGANDAN FILM',kind:'Movie',description:'One night in the city brings a boda rider, a radio host and a runaway bride onto the same unexpected path.',poster:'linear-gradient(145deg,#d17e4b,#653c38 47%,#17151c)',shelf:'new'},
